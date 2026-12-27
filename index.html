@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>多机型零基础飞行训练系统 · Flight Academy</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand" id="brand-home" title="返回首页总览">
+          <div class="brand-badge" id="brand-badge">CJ-6A</div>
+          <div class="brand-text">
+            <div class="brand-title" id="brand-title">初教-6 零基础飞行训练系统</div>
+            <div class="brand-sub" id="brand-sub">NANCHANG CJ-6A FLIGHT ACADEMY</div>
+          </div>
+        </div>
+
+        <label class="aircraft-picker" title="切换训练机型（各机型进度独立记录）">
+          <span class="picker-label">机型</span>
+          <select id="aircraft-selector" aria-label="选择训练机型"></select>
+        </label>
+      </div>
+
+      <nav class="main-nav" id="main-nav" aria-label="训练阶段导航">
+        <button class="nav-btn active" data-route="dashboard">总览</button>
+        <button class="nav-btn" data-route="theory">1. 基础理论</button>
+        <button class="nav-btn" data-route="cockpit">2. 座舱认知</button>
+        <button class="nav-btn" data-route="cpt">3. 程序演练</button>
+        <button class="nav-btn" data-route="sim">4. 模拟飞行</button>
+        <button class="nav-btn" data-route="exam">5. 结业考核</button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="rank-pill" id="rank-pill" title="当前机型学员等级与总进度">
+          <span class="rank-dot"></span>
+          <span id="rank-label">地面学员</span>
+          <span class="rank-pct" id="rank-pct">0%</span>
+        </div>
+        <button class="icon-btn" id="audio-toggle-btn" title="开启/静音引擎与座舱音效">
+          🔊 音效开
+        </button>
+      </div>
+    </header>
+
+    <main id="app-view" class="app-view"></main>
+  </div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
